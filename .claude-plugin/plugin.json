@@ -1,0 +1,1 @@
+{ "name": "tts-reader", "version": "0.1.0", "types": "./types/index.d.ts", "description": "A read-aloud button above the prompt: click to hear the last answer in Bulgarian or English" }

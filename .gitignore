@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# written by Claude Code when it loads the mod
+.claude-plugin/types/
+# a local ffmpeg, if one was dropped here instead of installed
+ffmpeg.exe
