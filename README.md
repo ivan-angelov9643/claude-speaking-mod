@@ -10,6 +10,21 @@ picked from the text). It puts a 🔊 under each reply and a transport bar above
 Speed changes live without changing pitch, the timeline is clickable, and selecting text in a reply
 while it plays jumps to that sentence. Windows only. Install steps: [SETUP.md](SETUP.md).
 
+## Install
+
+In Claude Code, run:
+
+```
+/plugin marketplace add ivan-angelov9643/claude-speaking-mod
+/plugin install tts-reader@claude-speaking-mod
+```
+
+Then install the Python packages and restart Claude Code (see [SETUP.md](SETUP.md)):
+
+```powershell
+python -m pip install edge-tts wordninja
+```
+
 ## Layout
 
 The mod (TypeScript, run by Claude Code) draws the UI and keeps the queue. It starts the player
