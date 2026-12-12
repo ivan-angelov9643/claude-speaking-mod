@@ -1,0 +1,11 @@
+{
+  "name": "claude-speaking-mod",
+  "owner": { "name": "Ivan Angelov" },
+  "plugins": [
+    {
+      "name": "tts-reader",
+      "source": "./",
+      "description": "Read-aloud button above the prompt: click to hear the last answer in Bulgarian or English"
+    }
+  ]
+}
